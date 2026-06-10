@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+
+# Runtime data
+postgres-data/
+spark-checkpoints/
+derby.log
+metastore_db/
+
+# Local secrets / overrides
+.env
+*.local
